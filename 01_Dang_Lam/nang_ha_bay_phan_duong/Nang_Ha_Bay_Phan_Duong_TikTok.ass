@@ -1,0 +1,69 @@
+﻿[Script Info]
+Title: Nắng Hạ Bảy Phần Đường - Nấmm Music
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: OutroNote,VNF Quicksand,32,&H00FAF3E6,&H00FAF3E6,&H280A0C16,&H98000000,0,-1,0,0,100,100,1.6,0,1,1.8,2.6,5,40,40,40,1
+Style: LyricRoll,Anton,54,&H0066D4FF,&H00FFFDF8,&H180B0D16,&HA8000000,0,0,0,0,100,100,0.6,0,1,3.2,4.0,5,56,56,40,1
+Style: VectorFX,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:58.60,VectorFX,,0,0,0,,{\an7\pos(0,1916)\1c&H00FFFFFF&\1a&HD4&\bord0\shad0\p1}m 0 0 l 1080 0 l 1080 4 l 0 4{\p0}
+Dialogue: 3,0:00:00.00,0:00:58.60,VectorFX,,0,0,0,,{\an7\pos(0,1916)\1c&H0076D6FF&\1a&H14&\bord0\shad0\clip(0,1915,2,1920)\t(0,58600,\clip(0,1915,1080,1920))\p1}m 0 0 l 1080 0 l 1080 4 l 0 4{\p0}
+Dialogue: 3,0:00:00.00,0:00:00.44,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Hey! Hey!
+Dialogue: 4,0:00:00.44,0:00:01.32,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf70}Hey! {\kf18}Hey!
+Dialogue: 3,0:00:01.32,0:00:01.60,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Hey! Hey!
+Dialogue: 3,0:00:00.44,0:00:01.32,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Mở ra mùa hè ngọt đúng bảy phần đường
+Dialogue: 4,0:00:01.32,0:00:04.24,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf24}Mở {\kf28}ra {\kf38}mùa {\kf34}hè {\kf34}ngọt {\kf28}đúng {\kf24}bảy {\kf34}phần {\kf48}đường
+Dialogue: 3,0:00:04.24,0:00:04.52,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Mở ra mùa hè ngọt đúng bảy phần đường
+Dialogue: 3,0:00:01.32,0:00:04.24,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Nắng lên lung linh soi ánh mắt thật thương
+Dialogue: 4,0:00:04.24,0:00:07.58,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf48}Nắng {\kf20}lên {\kf36}lung {\kf38}linh {\kf28}soi {\kf42}ánh {\kf16}mắt {\kf48}thật {\kf58}thương
+Dialogue: 3,0:00:07.58,0:00:07.86,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Nắng lên lung linh soi ánh mắt thật thương
+Dialogue: 3,0:00:04.24,0:00:07.58,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Nắm tay nhau chạy ra phía biển bao la
+Dialogue: 4,0:00:07.58,0:00:11.34,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf50}Nắm {\kf34}tay {\kf42}nhau {\kf26}chạy {\kf34}ra {\kf60}phía {\kf44}biển {\kf38}bao {\kf48}la
+Dialogue: 3,0:00:11.34,0:00:11.62,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Nắm tay nhau chạy ra phía biển bao la
+Dialogue: 3,0:00:07.58,0:00:11.34,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Hát vang khúc ca thanh xuân chẳng nhạt nhòa
+Dialogue: 4,0:00:11.34,0:00:13.98,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf34}Hát {\kf16}vang {\kf18}khúc {\kf20}ca {\kf26}thanh {\kf16}xuân {\kf30}chẳng {\kf30}nhạt {\kf74}nhòa
+Dialogue: 3,0:00:13.98,0:00:14.26,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Hát vang khúc ca thanh xuân chẳng nhạt nhòa
+Dialogue: 3,0:00:11.34,0:00:13.98,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Mở ra mùa hè, chạy về phía mặt trời!
+Dialogue: 4,0:00:13.98,0:00:17.30,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf22}Mở {\kf24}ra {\kf46}mùa {\kf42}hè, {\kf14}chạy {\kf12}về {\kf40}phía {\kf30}mặt {\kf80}trời!
+Dialogue: 3,0:00:17.30,0:00:17.58,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Mở ra mùa hè, chạy về phía mặt trời!
+Dialogue: 3,0:00:13.98,0:00:17.30,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Give me that sweet summer glow, oh yeah!
+Dialogue: 4,0:00:17.30,0:00:23.80,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf14}Give {\kf24}me {\kf26}that {\kf62}sweet {\kf72}summer {\kf48}glow, {\kf50}oh {\kf116}yeah!
+Dialogue: 3,0:00:23.80,0:00:24.08,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Give me that sweet summer glow, oh yeah!
+Dialogue: 3,0:00:17.30,0:00:23.80,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Give me that sweet summer glow, oh yeah!
+Dialogue: 4,0:00:23.80,0:00:30.52,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf88}Give {\kf66}me {\kf28}that {\kf64}sweet {\kf88}summer {\kf206}glow, {\kf90}oh {\kf42}yeah!
+Dialogue: 3,0:00:30.52,0:00:30.80,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Give me that sweet summer glow, oh yeah!
+Dialogue: 3,0:00:23.80,0:00:30.52,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Cầm chiếc máy ảnh ta lưu giữ từng giây
+Dialogue: 4,0:00:30.52,0:00:33.74,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0078DEFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx100\fscy100)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf40}Cầm {\kf20}chiếc {\kf16}máy {\kf44}ảnh {\kf20}ta {\kf22}lưu {\kf30}giữ {\kf44}từng {\kf86}giây
+Dialogue: 3,0:00:33.74,0:00:34.02,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0078DEFF&\fscx100\fscy100\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Cầm chiếc máy ảnh ta lưu giữ từng giây
+Dialogue: 3,0:00:30.52,0:00:33.74,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Góc phố ngập nắng hai ta chẳng rời tay
+Dialogue: 4,0:00:33.74,0:00:36.96,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0078DEFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx100\fscy100)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf32}Góc {\kf22}phố {\kf20}ngập {\kf36}nắng {\kf20}hai {\kf14}ta {\kf54}chẳng {\kf36}rời {\kf88}tay
+Dialogue: 3,0:00:36.96,0:00:37.24,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0078DEFF&\fscx100\fscy100\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Góc phố ngập nắng hai ta chẳng rời tay
+Dialogue: 3,0:00:33.74,0:00:36.96,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Vài câu trêu đùa mà má bỗng ửng hồng
+Dialogue: 4,0:00:36.96,0:00:39.88,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0078DEFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx100\fscy100)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf22}Vài {\kf30}câu {\kf20}trêu {\kf30}đùa {\kf18}mà {\kf42}má {\kf28}bỗng {\kf46}ửng {\kf56}hồng
+Dialogue: 3,0:00:39.88,0:00:40.16,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0078DEFF&\fscx100\fscy100\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Vài câu trêu đùa mà má bỗng ửng hồng
+Dialogue: 3,0:00:36.96,0:00:39.88,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Cả bầu trời xanh thu hết vào trong lòng
+Dialogue: 4,0:00:39.88,0:00:43.00,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0078DEFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx100\fscy100)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf32}Cả {\kf20}bầu {\kf14}trời {\kf40}xanh {\kf34}thu {\kf46}hết {\kf22}vào {\kf46}trong {\kf58}lòng
+Dialogue: 3,0:00:43.00,0:00:43.28,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0078DEFF&\fscx100\fscy100\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Cả bầu trời xanh thu hết vào trong lòng
+Dialogue: 3,0:00:39.88,0:00:43.00,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Một, hai, ba — nhảy lên cùng nắng hạ!
+Dialogue: 4,0:00:43.00,0:00:45.66,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf64}Một, {\kf64}hai, {\kf8}ba {\kf18}nhảy {\kf28}lên {\kf24}cùng {\kf42}nắng {\kf18}hạ!
+Dialogue: 3,0:00:45.66,0:00:45.94,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Một, hai, ba — nhảy lên cùng nắng hạ!
+Dialogue: 3,0:00:43.00,0:00:45.66,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Mở ra mùa hè ngọt đúng bảy phần đường
+Dialogue: 4,0:00:45.66,0:00:48.32,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf18}Mở {\kf24}ra {\kf26}mùa {\kf26}hè {\kf42}ngọt {\kf22}đúng {\kf30}bảy {\kf26}phần {\kf52}đường
+Dialogue: 3,0:00:48.32,0:00:48.60,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Mở ra mùa hè ngọt đúng bảy phần đường
+Dialogue: 3,0:00:45.66,0:00:48.32,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Nắng lên lung linh soi ánh mắt thật thương
+Dialogue: 4,0:00:48.32,0:00:51.62,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf48}Nắng {\kf20}lên {\kf34}lung {\kf44}linh {\kf22}soi {\kf44}ánh {\kf20}mắt {\kf42}thật {\kf56}thương
+Dialogue: 3,0:00:51.62,0:00:51.90,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Nắng lên lung linh soi ánh mắt thật thương
+Dialogue: 3,0:00:48.32,0:00:51.62,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Nắm tay nhau chạy ra phía biển bao la
+Dialogue: 4,0:00:51.62,0:00:55.40,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf54}Nắm {\kf36}tay {\kf38}nhau {\kf24}chạy {\kf38}ra {\kf58}phía {\kf48}biển {\kf38}bao {\kf44}la
+Dialogue: 3,0:00:55.40,0:00:55.68,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Nắm tay nhau chạy ra phía biển bao la
+Dialogue: 3,0:00:51.62,0:00:55.40,LyricRoll,,0,0,0,,{\an5\move(540,1630,540,1575,0,230)\1c&H00FFFDF8&\fscx68\fscy68\alpha&HFF&\t(0,230,0.65,\alpha&H5A&)}Hát vang khúc ca thanh xuân chẳng nhạt nhòa
+Dialogue: 4,0:00:55.40,0:00:58.20,LyricRoll,,0,0,0,,{\an5\move(540,1575,540,1510,0,230)\1c&H0062CCFF&\2c&H00FFFDF8&\fscx68\fscy68\t(0,230,0.65,\fscx104\fscy104)\alpha&H5A&\t(0,195,\alpha&H00&)}{\kf34}Hát {\kf16}vang {\kf20}khúc {\kf18}ca {\kf28}thanh {\kf12}xuân {\kf34}chẳng {\kf28}nhạt {\kf90}nhòa
+Dialogue: 3,0:00:58.20,0:00:58.48,LyricRoll,,0,0,0,,{\an5\move(540,1510,540,1445,0,280)\1c&H0062CCFF&\fscx104\fscy104\alpha&H00&\t(0,280,0.75,\fscx84\fscy84\alpha&HFF&)}Hát vang khúc ca thanh xuân chẳng nhạt nhòa

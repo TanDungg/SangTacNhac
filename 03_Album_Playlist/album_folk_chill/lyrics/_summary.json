@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "01_tim_ve",
+    "title": "Tìm Về",
+    "duration": 257.23,
+    "match_ratio": 0.951,
+    "lines": 41,
+    "first_line_s": 22.02,
+    "last_line_s": 230.0
+  },
+  {
+    "slug": "02_giac_mo_trua",
+    "title": "Giấc Mơ Trưa",
+    "duration": 336.79,
+    "match_ratio": 0.98,
+    "lines": 49,
+    "first_line_s": 39.44,
+    "last_line_s": 329.1
+  },
+  {
+    "slug": "03_beo_dat_may_troi",
+    "title": "Bèo Dạt Mây Trôi",
+    "duration": 242.45,
+    "match_ratio": 0.955,
+    "lines": 22,
+    "first_line_s": 36.3,
+    "last_line_s": 228.04
+  },
+  {
+    "slug": "04_que_toi",
+    "title": "Quê Tôi",
+    "duration": 243.24,
+    "match_ratio": 0.941,
+    "lines": 34,
+    "first_line_s": 25.52,
+    "last_line_s": 236.32
+  },
+  {
+    "slug": "05_nang_tho_xu_hue",
+    "title": "Nàng Thơ Xứ Huế",
+    "duration": 278.04,
+    "match_ratio": 0.941,
+    "lines": 34,
+    "first_line_s": 32.6,
+    "last_line_s": 255.56
+  },
+  {
+    "slug": "06_gio_danh_do_dua",
+    "title": "Gió Đánh Đò Đưa",
+    "duration": 261.24,
+    "match_ratio": 1.0,
+    "lines": 22,
+    "first_line_s": 9.82,
+    "last_line_s": 234.8
+  }
+]

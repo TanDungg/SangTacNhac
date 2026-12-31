@@ -14,6 +14,7 @@ Thư mục này gom bản sao của toàn bộ các **video, thumbnail, metadata
 | 04 | **Tạm Xa Là Bao Lâu** *(Bridge → Drop Piano → Final Chorus)* | `04_Tam_Xa_La_Bao_Lau_TikTok_1080x1920.mp4` | `04_Tam_Xa_La_Bao_Lau_TikTok_Thumbnail_1080x1920.jpg` • `04_Tam_Xa_La_Bao_Lau_tiktok_metadata.md` | `61.00s` | **Đã lên lịch** `22/12/2026 10:00 VN` (`@namm2306`, ID `7721951734414773511`) |
 | 05 | **Chút Nắng Đầu Ngày** *(Voice Nữ — Pre-Drop → Chorus 1)* | `05_Chut_Nang_Dau_Ngay_TikTok_1080x1920.mp4` | `05_Chut_Nang_Dau_Ngay_TikTok_Thumbnail_1080x1920.jpg` • `05_Chut_Nang_Dau_Ngay_tiktok_metadata.md` | `34.00s` | **Đã lên lịch** `23/12/2026 10:00 VN` (`@namm2306`, ID `7722030971867909383`) |
 | 06 | **Anh Nợ Em Một Lời Xin Lỗi** *(Bridge → Drop Piano Final Chorus → 2 câu Outro • Sóng Mẫu 3 LED Peak-Hold)* | `06_Anh_No_Em_Mot_Loi_Xin_Loi_TikTok_1080x1920.mp4` | `06_Anh_No_Em_Mot_Loi_Xin_Loi_TikTok_Thumbnail_1080x1920.jpg` • `06_Anh_No_Em_Mot_Loi_Xin_Loi_tiktok_metadata.md` | `68.50s` | **Đã lên lịch** `24/12/2026 10:00 VN` (`@namm2306`, ID `7722390825774206216`) |
+| 08 | **Tìm Về** *(Folk Chill Short — Điệp khúc kéo về Album 6 bài • Sóng Mẫu 3 LED Peak-Hold)* | `08_Tim_Ve_Folk_Chill_Short_1080x1920.mp4` | `08_Tim_Ve_Folk_Chill_Short_Thumbnail_1080x1920.jpg` • `08_Tim_Ve_Folk_Chill_short_metadata.md` | `39.50s` | **Đã lên lịch 2 nền tảng:** YT Shorts **`28/12 10:30 VN`** (ID `7asJOTUCmBY`) • TikTok `@namm2306` **`28/12 10:00 VN`** |
 
 ---
 
@@ -25,6 +26,7 @@ Thư mục này gom bản sao của toàn bộ các **video, thumbnail, metadata
 | 02 | **Tết Về Nhà Đi Con** *(Official Full MV Lyric — Bản nâng cấp)* | `02_Tet_Ve_Nha_Di_Con_Official_Lyric_Video_1080p.mp4` | `02_Tet_Ve_Nha_Di_Con_YouTube_Thumbnail_1080p.jpg` • `02_Tet_Ve_Nha_Di_Con_youtube_metadata.md` • `02_Tet_Ve_Nha_Di_Con_Full.srt` | **Đã lên lịch `31/12/2026 09:00 VN`** (`02:00Z`) • ID `95-hjNXfO10` + thumbnail `1080p` OK. |
 | 03 | **Chẳng Cần Nói Chia Tay** *(Official Full MV Lyric)* | `03_Chang_Can_Noi_Chia_Tay_Official_Lyric_Video_1080p.mp4` | `03_Chang_Can_Noi_Chia_Tay_YouTube_Thumbnail_1080p.jpg` • `03_Chang_Can_Noi_Chia_Tay_youtube_metadata.md` • `03_Chang_Can_Noi_Chia_Tay_Full.srt` | **Đã lên lịch `07/01/2027 09:00 VN`** (`02:00Z`) • ID `PonDLwdFleM` + thumbnail `1080p` OK. |
 | 04 | **J97 Lofi Chill** *(Playlist Full Lyric 1080p)* | `04_J97_Lofi_Chill_Full_Lyric_Video_1080p.mp4` | `04_J97_Lofi_YouTube_Thumbnail_1080p.jpg` • `04_J97_Lofi_youtube_chapters_description.txt` | **Đã đăng `17/12/2026 19:00 VN`** • ID `jhSwg4rk-6o` (`@dunglun1998`). |
+| 05 | **Tìm Về Chốn Bình Yên** *(Album 6 Bản Dân Gian Đương Đại Chill — Full Lyric 1080p • Sóng Mẫu 3 LED Peak-Hold)* | `05_Tim_Ve_Chon_Binh_Yen_Folk_Chill_Album_1080p.mp4` | `05_Tim_Ve_Chon_Binh_Yen_YouTube_Thumbnail_1080p.jpg` • `05_Tim_Ve_Chon_Binh_Yen_Full_Lyrics.srt` • `05_Tim_Ve_Chon_Binh_Yen_youtube_chapters_description.txt` | **Đã lên lịch `28/12/2026 10:00 VN`** (`03:00Z`) • ID `_V-aFBYMcr4` + thumbnail `1080p` OK (`26:59`, `676.0 MB`, `bt709`, `-15.0 LUFS`). |
 
 ---
 

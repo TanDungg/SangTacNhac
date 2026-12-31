@@ -1,0 +1,2379 @@
+{
+  "v1_pc1": [
+    {
+      "word": "Chẳng",
+      "start": 33.5,
+      "end": 34.14
+    },
+    {
+      "word": "ngờ",
+      "start": 34.14,
+      "end": 34.4
+    },
+    {
+      "word": "hai",
+      "start": 34.4,
+      "end": 34.74
+    },
+    {
+      "word": "đứa",
+      "start": 34.74,
+      "end": 35.36
+    },
+    {
+      "word": "chỉ",
+      "start": 35.36,
+      "end": 35.72
+    },
+    {
+      "word": "đi",
+      "start": 35.72,
+      "end": 36.16
+    },
+    {
+      "word": "đến",
+      "start": 36.16,
+      "end": 36.54
+    },
+    {
+      "word": "đây",
+      "start": 36.54,
+      "end": 36.82
+    },
+    {
+      "word": "thôi.",
+      "start": 36.82,
+      "end": 37.5
+    },
+    {
+      "word": "Nhìn",
+      "start": 37.74,
+      "end": 37.9
+    },
+    {
+      "word": "khóe",
+      "start": 37.9,
+      "end": 38.18
+    },
+    {
+      "word": "mắt",
+      "start": 38.18,
+      "end": 38.4
+    },
+    {
+      "word": "anh",
+      "start": 38.4,
+      "end": 38.78
+    },
+    {
+      "word": "cay,",
+      "start": 38.78,
+      "end": 39.3
+    },
+    {
+      "word": "em",
+      "start": 39.48,
+      "end": 39.68
+    },
+    {
+      "word": "nghẹn",
+      "start": 39.68,
+      "end": 40.12
+    },
+    {
+      "word": "chẳng",
+      "start": 40.12,
+      "end": 40.58
+    },
+    {
+      "word": "nên",
+      "start": 40.58,
+      "end": 41.04
+    },
+    {
+      "word": "lời.",
+      "start": 41.04,
+      "end": 41.96
+    },
+    {
+      "word": "Cứ",
+      "start": 42.28,
+      "end": 42.4
+    },
+    {
+      "word": "ngỡ",
+      "start": 42.4,
+      "end": 42.64
+    },
+    {
+      "word": "ta",
+      "start": 42.64,
+      "end": 42.94
+    },
+    {
+      "word": "còn",
+      "start": 42.94,
+      "end": 43.38
+    },
+    {
+      "word": "cả",
+      "start": 43.38,
+      "end": 43.7
+    },
+    {
+      "word": "một",
+      "start": 43.7,
+      "end": 44.0
+    },
+    {
+      "word": "đời",
+      "start": 44.0,
+      "end": 44.24
+    },
+    {
+      "word": "rất",
+      "start": 44.24,
+      "end": 44.74
+    },
+    {
+      "word": "dài.",
+      "start": 44.74,
+      "end": 46.18
+    },
+    {
+      "word": "Để",
+      "start": 46.52,
+      "end": 46.62
+    },
+    {
+      "word": "tập",
+      "start": 46.62,
+      "end": 46.88
+    },
+    {
+      "word": "quen",
+      "start": 46.88,
+      "end": 47.12
+    },
+    {
+      "word": "dần",
+      "start": 47.12,
+      "end": 47.34
+    },
+    {
+      "word": "câu",
+      "start": 47.34,
+      "end": 47.66
+    },
+    {
+      "word": "tạm",
+      "start": 47.66,
+      "end": 47.94
+    },
+    {
+      "word": "biệt",
+      "start": 47.94,
+      "end": 48.22
+    },
+    {
+      "word": "chia",
+      "start": 48.22,
+      "end": 48.9
+    },
+    {
+      "word": "hai.",
+      "start": 48.9,
+      "end": 49.88
+    },
+    {
+      "word": "Anh",
+      "start": 50.92,
+      "end": 51.52
+    },
+    {
+      "word": "đừng",
+      "start": 51.52,
+      "end": 51.84
+    },
+    {
+      "word": "bận",
+      "start": 51.84,
+      "end": 52.06
+    },
+    {
+      "word": "lòng",
+      "start": 52.06,
+      "end": 52.3
+    },
+    {
+      "word": "phải",
+      "start": 52.3,
+      "end": 52.58
+    },
+    {
+      "word": "hứa",
+      "start": 52.58,
+      "end": 53.12
+    },
+    {
+      "word": "hẹn",
+      "start": 53.12,
+      "end": 53.38
+    },
+    {
+      "word": "gì",
+      "start": 53.38,
+      "end": 53.64
+    },
+    {
+      "word": "đâu.",
+      "start": 53.64,
+      "end": 54.26
+    },
+    {
+      "word": "Em",
+      "start": 54.52,
+      "end": 54.76
+    },
+    {
+      "word": "khóc",
+      "start": 54.76,
+      "end": 55.02
+    },
+    {
+      "word": "không",
+      "start": 55.02,
+      "end": 55.3
+    },
+    {
+      "word": "chỉ",
+      "start": 55.3,
+      "end": 55.54
+    },
+    {
+      "word": "vì",
+      "start": 55.54,
+      "end": 55.82
+    },
+    {
+      "word": "luyến",
+      "start": 55.82,
+      "end": 56.18
+    },
+    {
+      "word": "tiếc",
+      "start": 56.18,
+      "end": 56.6
+    },
+    {
+      "word": "qua",
+      "start": 56.6,
+      "end": 57.04
+    },
+    {
+      "word": "mau.",
+      "start": 57.04,
+      "end": 57.72
+    },
+    {
+      "word": "Chỉ",
+      "start": 58.48,
+      "end": 58.7
+    },
+    {
+      "word": "tiếc",
+      "start": 58.7,
+      "end": 59.0
+    },
+    {
+      "word": "hai",
+      "start": 59.0,
+      "end": 59.16
+    },
+    {
+      "word": "ta",
+      "start": 59.16,
+      "end": 59.46
+    },
+    {
+      "word": "đã",
+      "start": 59.46,
+      "end": 59.7
+    },
+    {
+      "word": "cố",
+      "start": 59.7,
+      "end": 60.1
+    },
+    {
+      "word": "gắng",
+      "start": 60.1,
+      "end": 60.6
+    },
+    {
+      "word": "thật",
+      "start": 60.6,
+      "end": 60.94
+    },
+    {
+      "word": "nhiều.",
+      "start": 60.94,
+      "end": 61.88
+    },
+    {
+      "word": "Sau",
+      "start": 62.06,
+      "end": 62.42
+    },
+    {
+      "word": "cùng",
+      "start": 62.42,
+      "end": 62.7
+    },
+    {
+      "word": "vẫn",
+      "start": 62.7,
+      "end": 63.04
+    },
+    {
+      "word": "thua",
+      "start": 63.04,
+      "end": 63.4
+    },
+    {
+      "word": "hai",
+      "start": 63.4,
+      "end": 63.74
+    },
+    {
+      "word": "chữ",
+      "start": 63.74,
+      "end": 64.32
+    },
+    {
+      "word": "không",
+      "start": 64.32,
+      "end": 64.88
+    },
+    {
+      "word": "hợp",
+      "start": 64.88,
+      "end": 65.34
+    },
+    {
+      "word": "nhau.",
+      "start": 65.34,
+      "end": 66.88
+    },
+    {
+      "word": "Có",
+      "start": 68.9,
+      "end": 69.14
+    },
+    {
+      "word": "lẽ",
+      "start": 69.14,
+      "end": 69.34
+    },
+    {
+      "word": "buông",
+      "start": 69.34,
+      "end": 69.58
+    },
+    {
+      "word": "tay",
+      "start": 69.58,
+      "end": 69.82
+    },
+    {
+      "word": "là",
+      "start": 69.82,
+      "end": 70.08
+    },
+    {
+      "word": "điều",
+      "start": 70.08,
+      "end": 70.28
+    },
+    {
+      "word": "tốt",
+      "start": 70.28,
+      "end": 70.56
+    },
+    {
+      "word": "nhất",
+      "start": 70.56,
+      "end": 70.86
+    },
+    {
+      "word": "lúc",
+      "start": 70.86,
+      "end": 71.24
+    },
+    {
+      "word": "này.",
+      "start": 71.24,
+      "end": 71.76
+    },
+    {
+      "word": "Để",
+      "start": 71.92,
+      "end": 72.04
+    },
+    {
+      "word": "cả",
+      "start": 72.04,
+      "end": 72.32
+    },
+    {
+      "word": "hai",
+      "start": 72.32,
+      "end": 72.52
+    },
+    {
+      "word": "thôi",
+      "start": 72.52,
+      "end": 72.82
+    },
+    {
+      "word": "làm",
+      "start": 72.82,
+      "end": 73.06
+    },
+    {
+      "word": "nhau",
+      "start": 73.06,
+      "end": 73.3
+    },
+    {
+      "word": "ổn",
+      "start": 73.3,
+      "end": 73.6
+    },
+    {
+      "word": "thương",
+      "start": 73.6,
+      "end": 74.0
+    },
+    {
+      "word": "thêm",
+      "start": 74.0,
+      "end": 74.54
+    },
+    {
+      "word": "từng",
+      "start": 74.54,
+      "end": 74.98
+    },
+    {
+      "word": "ngày.",
+      "start": 74.98,
+      "end": 75.98
+    },
+    {
+      "word": "Miệng",
+      "start": 75.98,
+      "end": 77.14
+    },
+    {
+      "word": "cố",
+      "start": 77.14,
+      "end": 77.3
+    },
+    {
+      "word": "mỉm",
+      "start": 77.3,
+      "end": 77.68
+    },
+    {
+      "word": "cười",
+      "start": 77.68,
+      "end": 77.96
+    },
+    {
+      "word": "mà",
+      "start": 77.96,
+      "end": 78.26
+    },
+    {
+      "word": "nước",
+      "start": 78.26,
+      "end": 78.52
+    },
+    {
+      "word": "mắt",
+      "start": 78.52,
+      "end": 78.8
+    },
+    {
+      "word": "cứ",
+      "start": 78.8,
+      "end": 79.24
+    },
+    {
+      "word": "rơi.",
+      "start": 79.24,
+      "end": 79.88
+    },
+    {
+      "word": "Phải",
+      "start": 79.96,
+      "end": 80.24
+    },
+    {
+      "word": "dặn",
+      "start": 80.24,
+      "end": 80.54
+    },
+    {
+      "word": "lòng",
+      "start": 80.54,
+      "end": 80.76
+    },
+    {
+      "word": "bao",
+      "start": 80.76,
+      "end": 81.0
+    },
+    {
+      "word": "nhiêu",
+      "start": 81.0,
+      "end": 81.26
+    },
+    {
+      "word": "lần",
+      "start": 81.26,
+      "end": 81.48
+    },
+    {
+      "word": "mới",
+      "start": 81.48,
+      "end": 82.24
+    },
+    {
+      "word": "quên",
+      "start": 82.24,
+      "end": 82.88
+    },
+    {
+      "word": "được",
+      "start": 82.88,
+      "end": 83.28
+    },
+    {
+      "word": "người.",
+      "start": 83.28,
+      "end": 83.98
+    }
+  ],
+  "c1": [
+    {
+      "word": "Nói",
+      "start": 85.42,
+      "end": 86.02
+    },
+    {
+      "word": "em",
+      "start": 86.02,
+      "end": 86.5
+    },
+    {
+      "word": "nghe,",
+      "start": 86.5,
+      "end": 87.0
+    },
+    {
+      "word": "anh",
+      "start": 87.1,
+      "end": 87.24
+    },
+    {
+      "word": "còn",
+      "start": 87.24,
+      "end": 87.54
+    },
+    {
+      "word": "thương",
+      "start": 87.54,
+      "end": 87.88
+    },
+    {
+      "word": "em",
+      "start": 87.88,
+      "end": 88.28
+    },
+    {
+      "word": "không?",
+      "start": 88.28,
+      "end": 88.84
+    },
+    {
+      "word": "Đừng",
+      "start": 89.14,
+      "end": 89.32
+    },
+    {
+      "word": "lặng",
+      "start": 89.32,
+      "end": 89.6
+    },
+    {
+      "word": "im",
+      "start": 89.6,
+      "end": 89.78
+    },
+    {
+      "word": "để",
+      "start": 89.78,
+      "end": 90.06
+    },
+    {
+      "word": "lòng",
+      "start": 90.06,
+      "end": 90.3
+    },
+    {
+      "word": "em",
+      "start": 90.3,
+      "end": 90.64
+    },
+    {
+      "word": "vỡ",
+      "start": 90.64,
+      "end": 91.5
+    },
+    {
+      "word": "òa",
+      "start": 91.5,
+      "end": 91.9
+    },
+    {
+      "word": "giữa",
+      "start": 91.9,
+      "end": 92.06
+    },
+    {
+      "word": "đêm",
+      "start": 92.06,
+      "end": 92.32
+    },
+    {
+      "word": "đông.",
+      "start": 92.32,
+      "end": 93.26
+    },
+    {
+      "word": "Em",
+      "start": 93.68,
+      "end": 93.8
+    },
+    {
+      "word": "chẳng",
+      "start": 93.8,
+      "end": 94.08
+    },
+    {
+      "word": "thể",
+      "start": 94.08,
+      "end": 94.32
+    },
+    {
+      "word": "nhìn",
+      "start": 94.32,
+      "end": 94.6
+    },
+    {
+      "word": "thẳng",
+      "start": 94.6,
+      "end": 95.04
+    },
+    {
+      "word": "vào",
+      "start": 95.04,
+      "end": 95.34
+    },
+    {
+      "word": "mắt",
+      "start": 95.34,
+      "end": 95.62
+    },
+    {
+      "word": "anh",
+      "start": 95.62,
+      "end": 95.88
+    },
+    {
+      "word": "lúc",
+      "start": 95.88,
+      "end": 96.38
+    },
+    {
+      "word": "này.",
+      "start": 96.38,
+      "end": 97.1
+    },
+    {
+      "word": "Mà",
+      "start": 97.36,
+      "end": 97.56
+    },
+    {
+      "word": "thốt",
+      "start": 97.56,
+      "end": 97.88
+    },
+    {
+      "word": "lên",
+      "start": 97.88,
+      "end": 98.08
+    },
+    {
+      "word": "câu",
+      "start": 98.08,
+      "end": 98.34
+    },
+    {
+      "word": "tạm",
+      "start": 98.34,
+      "end": 98.74
+    },
+    {
+      "word": "biệt",
+      "start": 98.74,
+      "end": 98.98
+    },
+    {
+      "word": "sao",
+      "start": 98.98,
+      "end": 99.36
+    },
+    {
+      "word": "quá",
+      "start": 99.36,
+      "end": 99.88
+    },
+    {
+      "word": "đắng",
+      "start": 99.88,
+      "end": 100.62
+    },
+    {
+      "word": "cay.",
+      "start": 100.62,
+      "end": 101.12
+    },
+    {
+      "word": "Anh",
+      "start": 101.12,
+      "end": 101.96
+    },
+    {
+      "word": "hiểu",
+      "start": 101.96,
+      "end": 102.38
+    },
+    {
+      "word": "lòng",
+      "start": 102.38,
+      "end": 102.64
+    },
+    {
+      "word": "em,",
+      "start": 102.64,
+      "end": 103.04
+    },
+    {
+      "word": "hiểu",
+      "start": 103.06,
+      "end": 103.38
+    },
+    {
+      "word": "rất",
+      "start": 103.38,
+      "end": 103.66
+    },
+    {
+      "word": "rõ",
+      "start": 103.66,
+      "end": 104.08
+    },
+    {
+      "word": "em",
+      "start": 104.08,
+      "end": 104.6
+    },
+    {
+      "word": "mà.",
+      "start": 104.6,
+      "end": 105.18
+    },
+    {
+      "word": "Chẳng",
+      "start": 105.3,
+      "end": 105.66
+    },
+    {
+      "word": "đủ",
+      "start": 105.66,
+      "end": 105.92
+    },
+    {
+      "word": "can",
+      "start": 105.92,
+      "end": 106.16
+    },
+    {
+      "word": "đảm",
+      "start": 106.16,
+      "end": 106.44
+    },
+    {
+      "word": "nhìn",
+      "start": 106.44,
+      "end": 106.7
+    },
+    {
+      "word": "bóng",
+      "start": 106.7,
+      "end": 107.2
+    },
+    {
+      "word": "anh",
+      "start": 107.2,
+      "end": 107.38
+    },
+    {
+      "word": "bước",
+      "start": 107.38,
+      "end": 107.82
+    },
+    {
+      "word": "thật",
+      "start": 107.82,
+      "end": 108.36
+    },
+    {
+      "word": "xa.",
+      "start": 108.36,
+      "end": 109.18
+    },
+    {
+      "word": "Anh",
+      "start": 109.46,
+      "end": 109.6
+    },
+    {
+      "word": "biết",
+      "start": 109.6,
+      "end": 109.88
+    },
+    {
+      "word": "em",
+      "start": 109.88,
+      "end": 110.2
+    },
+    {
+      "word": "yếu",
+      "start": 110.2,
+      "end": 110.72
+    },
+    {
+      "word": "mềm",
+      "start": 110.72,
+      "end": 111.56
+    },
+    {
+      "word": "chẳng",
+      "start": 111.56,
+      "end": 112.02
+    },
+    {
+      "word": "giấu",
+      "start": 112.02,
+      "end": 112.38
+    },
+    {
+      "word": "được",
+      "start": 112.38,
+      "end": 112.76
+    },
+    {
+      "word": "đâu.",
+      "start": 112.76,
+      "end": 113.78
+    },
+    {
+      "word": "Chỉ",
+      "start": 114.44,
+      "end": 114.6
+    },
+    {
+      "word": "muốn",
+      "start": 114.6,
+      "end": 114.88
+    },
+    {
+      "word": "chạy",
+      "start": 114.88,
+      "end": 115.22
+    },
+    {
+      "word": "về",
+      "start": 115.22,
+      "end": 115.48
+    },
+    {
+      "word": "ôm",
+      "start": 115.48,
+      "end": 116.26
+    },
+    {
+      "word": "chặt",
+      "start": 116.26,
+      "end": 116.52
+    },
+    {
+      "word": "anh",
+      "start": 116.52,
+      "end": 117.58
+    },
+    {
+      "word": "như",
+      "start": 117.58,
+      "end": 117.94
+    },
+    {
+      "word": "ban",
+      "start": 117.94,
+      "end": 118.82
+    },
+    {
+      "word": "đầu.",
+      "start": 118.82,
+      "end": 119.36
+    }
+  ],
+  "v2_pc2": [
+    {
+      "word": "Anh",
+      "start": 136.72,
+      "end": 137.32
+    },
+    {
+      "word": "đừng",
+      "start": 137.32,
+      "end": 137.6
+    },
+    {
+      "word": "bận",
+      "start": 137.6,
+      "end": 137.88
+    },
+    {
+      "word": "lòng",
+      "start": 137.88,
+      "end": 138.14
+    },
+    {
+      "word": "phải",
+      "start": 138.14,
+      "end": 138.46
+    },
+    {
+      "word": "an",
+      "start": 138.46,
+      "end": 138.76
+    },
+    {
+      "word": "ủi",
+      "start": 138.76,
+      "end": 139.06
+    },
+    {
+      "word": "làm",
+      "start": 139.06,
+      "end": 139.34
+    },
+    {
+      "word": "chi.",
+      "start": 139.34,
+      "end": 139.82
+    },
+    {
+      "word": "Thật",
+      "start": 140.06,
+      "end": 140.1
+    },
+    {
+      "word": "ra",
+      "start": 140.1,
+      "end": 140.42
+    },
+    {
+      "word": "em",
+      "start": 140.42,
+      "end": 140.64
+    },
+    {
+      "word": "khóc",
+      "start": 140.64,
+      "end": 141.0
+    },
+    {
+      "word": "chính",
+      "start": 141.0,
+      "end": 141.34
+    },
+    {
+      "word": "vì",
+      "start": 141.34,
+      "end": 141.68
+    },
+    {
+      "word": "chẳng",
+      "start": 141.68,
+      "end": 142.14
+    },
+    {
+      "word": "nỡ",
+      "start": 142.14,
+      "end": 142.72
+    },
+    {
+      "word": "chia",
+      "start": 142.72,
+      "end": 143.28
+    },
+    {
+      "word": "ly.",
+      "start": 143.28,
+      "end": 144.42
+    },
+    {
+      "word": "Mình",
+      "start": 145.0,
+      "end": 145.14
+    },
+    {
+      "word": "từng",
+      "start": 145.14,
+      "end": 145.42
+    },
+    {
+      "word": "thương",
+      "start": 145.42,
+      "end": 145.68
+    },
+    {
+      "word": "nhau",
+      "start": 145.68,
+      "end": 146.16
+    },
+    {
+      "word": "bằng",
+      "start": 146.16,
+      "end": 146.42
+    },
+    {
+      "word": "tất",
+      "start": 146.42,
+      "end": 146.76
+    },
+    {
+      "word": "cả",
+      "start": 146.76,
+      "end": 147.04
+    },
+    {
+      "word": "niềm",
+      "start": 147.04,
+      "end": 147.56
+    },
+    {
+      "word": "tin.",
+      "start": 147.56,
+      "end": 147.86
+    },
+    {
+      "word": "Vậy",
+      "start": 147.98,
+      "end": 148.16
+    },
+    {
+      "word": "mà",
+      "start": 148.16,
+      "end": 148.42
+    },
+    {
+      "word": "hôm",
+      "start": 148.42,
+      "end": 148.78
+    },
+    {
+      "word": "nay",
+      "start": 148.78,
+      "end": 149.14
+    },
+    {
+      "word": "chỉ",
+      "start": 149.14,
+      "end": 149.46
+    },
+    {
+      "word": "còn",
+      "start": 149.46,
+      "end": 149.78
+    },
+    {
+      "word": "lại",
+      "start": 149.78,
+      "end": 150.02
+    },
+    {
+      "word": "lặng",
+      "start": 150.02,
+      "end": 150.56
+    },
+    {
+      "word": "im.",
+      "start": 150.56,
+      "end": 151.42
+    },
+    {
+      "word": "Có",
+      "start": 152.88,
+      "end": 153.22
+    },
+    {
+      "word": "lẽ",
+      "start": 153.22,
+      "end": 153.42
+    },
+    {
+      "word": "buông",
+      "start": 153.42,
+      "end": 153.64
+    },
+    {
+      "word": "tay",
+      "start": 153.64,
+      "end": 153.92
+    },
+    {
+      "word": "là",
+      "start": 153.92,
+      "end": 154.18
+    },
+    {
+      "word": "điều",
+      "start": 154.18,
+      "end": 154.4
+    },
+    {
+      "word": "tốt",
+      "start": 154.4,
+      "end": 154.68
+    },
+    {
+      "word": "nhất",
+      "start": 154.68,
+      "end": 154.96
+    },
+    {
+      "word": "lúc",
+      "start": 154.96,
+      "end": 155.38
+    },
+    {
+      "word": "này.",
+      "start": 155.38,
+      "end": 155.86
+    },
+    {
+      "word": "Để",
+      "start": 156.06,
+      "end": 156.16
+    },
+    {
+      "word": "cả",
+      "start": 156.16,
+      "end": 156.48
+    },
+    {
+      "word": "hai",
+      "start": 156.48,
+      "end": 156.64
+    },
+    {
+      "word": "thôi",
+      "start": 156.64,
+      "end": 156.94
+    },
+    {
+      "word": "làm",
+      "start": 156.94,
+      "end": 157.18
+    },
+    {
+      "word": "nhau",
+      "start": 157.18,
+      "end": 157.42
+    },
+    {
+      "word": "ổn",
+      "start": 157.42,
+      "end": 157.72
+    },
+    {
+      "word": "thương",
+      "start": 157.72,
+      "end": 158.14
+    },
+    {
+      "word": "thêm",
+      "start": 158.14,
+      "end": 158.66
+    },
+    {
+      "word": "từng",
+      "start": 158.66,
+      "end": 159.54
+    },
+    {
+      "word": "ngày.",
+      "start": 159.54,
+      "end": 160.28
+    },
+    {
+      "word": "Miệng",
+      "start": 160.28,
+      "end": 161.32
+    },
+    {
+      "word": "cố",
+      "start": 161.32,
+      "end": 161.44
+    },
+    {
+      "word": "mỉm",
+      "start": 161.44,
+      "end": 161.8
+    },
+    {
+      "word": "cười",
+      "start": 161.8,
+      "end": 162.14
+    },
+    {
+      "word": "mà",
+      "start": 162.14,
+      "end": 162.44
+    },
+    {
+      "word": "nước",
+      "start": 162.44,
+      "end": 162.72
+    },
+    {
+      "word": "mắt",
+      "start": 162.72,
+      "end": 162.98
+    },
+    {
+      "word": "cứ",
+      "start": 162.98,
+      "end": 163.4
+    },
+    {
+      "word": "rơi.",
+      "start": 163.4,
+      "end": 164.12
+    },
+    {
+      "word": "Phải",
+      "start": 164.16,
+      "end": 164.42
+    },
+    {
+      "word": "dặn",
+      "start": 164.42,
+      "end": 164.74
+    },
+    {
+      "word": "lòng",
+      "start": 164.74,
+      "end": 164.94
+    },
+    {
+      "word": "bao",
+      "start": 164.94,
+      "end": 165.22
+    },
+    {
+      "word": "nhiêu",
+      "start": 165.22,
+      "end": 165.48
+    },
+    {
+      "word": "lần",
+      "start": 165.48,
+      "end": 165.66
+    },
+    {
+      "word": "mới",
+      "start": 165.66,
+      "end": 166.58
+    },
+    {
+      "word": "quên",
+      "start": 166.58,
+      "end": 167.12
+    },
+    {
+      "word": "được",
+      "start": 167.12,
+      "end": 167.5
+    },
+    {
+      "word": "người.",
+      "start": 167.5,
+      "end": 168.84
+    }
+  ],
+  "c2": [
+    {
+      "word": "Nói",
+      "start": 169.0,
+      "end": 170.1
+    },
+    {
+      "word": "em",
+      "start": 170.1,
+      "end": 170.68
+    },
+    {
+      "word": "nghe,",
+      "start": 170.68,
+      "end": 171.16
+    },
+    {
+      "word": "anh",
+      "start": 171.24,
+      "end": 171.46
+    },
+    {
+      "word": "còn",
+      "start": 171.46,
+      "end": 171.7
+    },
+    {
+      "word": "thương",
+      "start": 171.7,
+      "end": 172.08
+    },
+    {
+      "word": "em",
+      "start": 172.08,
+      "end": 172.46
+    },
+    {
+      "word": "không?",
+      "start": 172.46,
+      "end": 173.04
+    },
+    {
+      "word": "Đừng",
+      "start": 173.32,
+      "end": 173.5
+    },
+    {
+      "word": "lặng",
+      "start": 173.5,
+      "end": 173.84
+    },
+    {
+      "word": "im",
+      "start": 173.84,
+      "end": 174.0
+    },
+    {
+      "word": "để",
+      "start": 174.0,
+      "end": 174.28
+    },
+    {
+      "word": "lòng",
+      "start": 174.28,
+      "end": 174.5
+    },
+    {
+      "word": "em",
+      "start": 174.5,
+      "end": 174.94
+    },
+    {
+      "word": "vỡ",
+      "start": 174.94,
+      "end": 175.6
+    },
+    {
+      "word": "òa",
+      "start": 175.6,
+      "end": 175.96
+    },
+    {
+      "word": "giữa",
+      "start": 175.96,
+      "end": 176.12
+    },
+    {
+      "word": "đêm",
+      "start": 176.12,
+      "end": 176.58
+    },
+    {
+      "word": "đông.",
+      "start": 176.58,
+      "end": 177.46
+    },
+    {
+      "word": "Em",
+      "start": 177.96,
+      "end": 177.96
+    },
+    {
+      "word": "chẳng",
+      "start": 177.96,
+      "end": 178.28
+    },
+    {
+      "word": "thể",
+      "start": 178.28,
+      "end": 178.48
+    },
+    {
+      "word": "nhìn",
+      "start": 178.48,
+      "end": 178.76
+    },
+    {
+      "word": "thẳng",
+      "start": 178.76,
+      "end": 179.16
+    },
+    {
+      "word": "vào",
+      "start": 179.16,
+      "end": 179.5
+    },
+    {
+      "word": "mắt",
+      "start": 179.5,
+      "end": 179.8
+    },
+    {
+      "word": "anh",
+      "start": 179.8,
+      "end": 180.04
+    },
+    {
+      "word": "lúc",
+      "start": 180.04,
+      "end": 180.58
+    },
+    {
+      "word": "này.",
+      "start": 180.58,
+      "end": 181.36
+    },
+    {
+      "word": "Mà",
+      "start": 181.52,
+      "end": 181.72
+    },
+    {
+      "word": "thốt",
+      "start": 181.72,
+      "end": 182.04
+    },
+    {
+      "word": "lên",
+      "start": 182.04,
+      "end": 182.26
+    },
+    {
+      "word": "câu",
+      "start": 182.26,
+      "end": 182.5
+    },
+    {
+      "word": "tạm",
+      "start": 182.5,
+      "end": 182.92
+    },
+    {
+      "word": "biệt",
+      "start": 182.92,
+      "end": 183.18
+    },
+    {
+      "word": "sao",
+      "start": 183.18,
+      "end": 183.5
+    },
+    {
+      "word": "quá",
+      "start": 183.5,
+      "end": 184.06
+    },
+    {
+      "word": "đắng",
+      "start": 184.06,
+      "end": 184.82
+    },
+    {
+      "word": "cay.",
+      "start": 184.82,
+      "end": 185.32
+    },
+    {
+      "word": "Anh",
+      "start": 185.32,
+      "end": 186.1
+    },
+    {
+      "word": "hiểu",
+      "start": 186.1,
+      "end": 186.54
+    },
+    {
+      "word": "lòng",
+      "start": 186.54,
+      "end": 186.78
+    },
+    {
+      "word": "em,",
+      "start": 186.78,
+      "end": 187.22
+    },
+    {
+      "word": "hiểu",
+      "start": 187.42,
+      "end": 187.58
+    },
+    {
+      "word": "rất",
+      "start": 187.58,
+      "end": 187.94
+    },
+    {
+      "word": "rõ",
+      "start": 187.94,
+      "end": 188.28
+    },
+    {
+      "word": "em",
+      "start": 188.28,
+      "end": 188.78
+    },
+    {
+      "word": "mà.",
+      "start": 188.78,
+      "end": 189.34
+    },
+    {
+      "word": "Chẳng",
+      "start": 189.58,
+      "end": 189.82
+    },
+    {
+      "word": "đủ",
+      "start": 189.82,
+      "end": 190.08
+    },
+    {
+      "word": "can",
+      "start": 190.08,
+      "end": 190.32
+    },
+    {
+      "word": "đảm",
+      "start": 190.32,
+      "end": 190.64
+    },
+    {
+      "word": "nhìn",
+      "start": 190.64,
+      "end": 190.84
+    },
+    {
+      "word": "bóng",
+      "start": 190.84,
+      "end": 191.4
+    },
+    {
+      "word": "anh",
+      "start": 191.4,
+      "end": 191.58
+    },
+    {
+      "word": "bước",
+      "start": 191.58,
+      "end": 192.0
+    },
+    {
+      "word": "thật",
+      "start": 192.0,
+      "end": 192.5
+    },
+    {
+      "word": "xa.",
+      "start": 192.5,
+      "end": 193.38
+    },
+    {
+      "word": "Anh",
+      "start": 193.64,
+      "end": 193.78
+    },
+    {
+      "word": "biết",
+      "start": 193.78,
+      "end": 194.06
+    },
+    {
+      "word": "em",
+      "start": 194.06,
+      "end": 194.34
+    },
+    {
+      "word": "yếu",
+      "start": 194.34,
+      "end": 194.86
+    },
+    {
+      "word": "mềm",
+      "start": 194.86,
+      "end": 195.74
+    },
+    {
+      "word": "chẳng",
+      "start": 195.74,
+      "end": 196.2
+    },
+    {
+      "word": "giấu",
+      "start": 196.2,
+      "end": 196.58
+    },
+    {
+      "word": "được",
+      "start": 196.58,
+      "end": 196.96
+    },
+    {
+      "word": "đâu.",
+      "start": 196.96,
+      "end": 197.86
+    },
+    {
+      "word": "Chỉ",
+      "start": 198.58,
+      "end": 198.76
+    },
+    {
+      "word": "muốn",
+      "start": 198.76,
+      "end": 199.04
+    },
+    {
+      "word": "chạy",
+      "start": 199.04,
+      "end": 199.36
+    },
+    {
+      "word": "về",
+      "start": 199.36,
+      "end": 199.62
+    },
+    {
+      "word": "ôm",
+      "start": 199.62,
+      "end": 200.4
+    },
+    {
+      "word": "chặt",
+      "start": 200.4,
+      "end": 200.7
+    },
+    {
+      "word": "anh",
+      "start": 200.7,
+      "end": 201.76
+    },
+    {
+      "word": "như",
+      "start": 201.76,
+      "end": 202.1
+    },
+    {
+      "word": "ban",
+      "start": 202.1,
+      "end": 202.96
+    },
+    {
+      "word": "đầu.",
+      "start": 202.96,
+      "end": 203.52
+    }
+  ],
+  "bridge_fc": [
+    {
+      "word": "Nếu",
+      "start": 206.54,
+      "end": 207.22
+    },
+    {
+      "word": "thời",
+      "start": 207.22,
+      "end": 207.6
+    },
+    {
+      "word": "gian",
+      "start": 207.6,
+      "end": 207.98
+    },
+    {
+      "word": "cho",
+      "start": 207.98,
+      "end": 208.26
+    },
+    {
+      "word": "hai",
+      "start": 208.26,
+      "end": 208.5
+    },
+    {
+      "word": "ta",
+      "start": 208.5,
+      "end": 208.72
+    },
+    {
+      "word": "quay",
+      "start": 208.72,
+      "end": 209.08
+    },
+    {
+      "word": "lại",
+      "start": 209.08,
+      "end": 209.24
+    },
+    {
+      "word": "từ",
+      "start": 209.24,
+      "end": 209.62
+    },
+    {
+      "word": "đầu.",
+      "start": 209.62,
+      "end": 209.98
+    },
+    {
+      "word": "Liệu",
+      "start": 210.08,
+      "end": 210.28
+    },
+    {
+      "word": "mình",
+      "start": 210.28,
+      "end": 210.52
+    },
+    {
+      "word": "có",
+      "start": 210.52,
+      "end": 210.84
+    },
+    {
+      "word": "nắm",
+      "start": 210.84,
+      "end": 211.28
+    },
+    {
+      "word": "chặt",
+      "start": 211.28,
+      "end": 211.58
+    },
+    {
+      "word": "tay",
+      "start": 211.58,
+      "end": 211.92
+    },
+    {
+      "word": "đi",
+      "start": 211.92,
+      "end": 212.72
+    },
+    {
+      "word": "hết",
+      "start": 212.72,
+      "end": 213.24
+    },
+    {
+      "word": "thương",
+      "start": 213.24,
+      "end": 213.64
+    },
+    {
+      "word": "đau?",
+      "start": 213.64,
+      "end": 213.98
+    },
+    {
+      "word": "Xin",
+      "start": 214.22,
+      "end": 214.3
+    },
+    {
+      "word": "lỗi",
+      "start": 214.3,
+      "end": 214.54
+    },
+    {
+      "word": "vì",
+      "start": 214.54,
+      "end": 214.82
+    },
+    {
+      "word": "chẳng",
+      "start": 214.82,
+      "end": 215.28
+    },
+    {
+      "word": "thể",
+      "start": 215.28,
+      "end": 215.56
+    },
+    {
+      "word": "nhìn",
+      "start": 215.56,
+      "end": 215.86
+    },
+    {
+      "word": "mắt",
+      "start": 215.86,
+      "end": 216.24
+    },
+    {
+      "word": "anh",
+      "start": 216.24,
+      "end": 216.54
+    },
+    {
+      "word": "nói",
+      "start": 216.54,
+      "end": 216.82
+    },
+    {
+      "word": "câu",
+      "start": 216.82,
+      "end": 217.24
+    },
+    {
+      "word": "chia",
+      "start": 217.24,
+      "end": 217.48
+    },
+    {
+      "word": "xa.",
+      "start": 217.48,
+      "end": 218.08
+    },
+    {
+      "word": "Bởi",
+      "start": 218.16,
+      "end": 218.38
+    },
+    {
+      "word": "trong",
+      "start": 218.38,
+      "end": 218.56
+    },
+    {
+      "word": "tim",
+      "start": 218.56,
+      "end": 218.9
+    },
+    {
+      "word": "em,",
+      "start": 218.9,
+      "end": 219.5
+    },
+    {
+      "word": "anh",
+      "start": 219.88,
+      "end": 220.14
+    },
+    {
+      "word": "vẫn",
+      "start": 220.14,
+      "end": 220.48
+    },
+    {
+      "word": "luôn",
+      "start": 220.48,
+      "end": 220.74
+    },
+    {
+      "word": "là",
+      "start": 220.74,
+      "end": 221.12
+    },
+    {
+      "word": "tất",
+      "start": 221.12,
+      "end": 221.68
+    },
+    {
+      "word": "cả.",
+      "start": 221.68,
+      "end": 222.84
+    },
+    {
+      "word": "Nói",
+      "start": 225.58,
+      "end": 226.24
+    },
+    {
+      "word": "em",
+      "start": 226.24,
+      "end": 226.8
+    },
+    {
+      "word": "nghe,",
+      "start": 226.8,
+      "end": 227.26
+    },
+    {
+      "word": "anh",
+      "start": 227.4,
+      "end": 227.56
+    },
+    {
+      "word": "còn",
+      "start": 227.56,
+      "end": 227.82
+    },
+    {
+      "word": "thương",
+      "start": 227.82,
+      "end": 228.18
+    },
+    {
+      "word": "em",
+      "start": 228.18,
+      "end": 228.56
+    },
+    {
+      "word": "không?",
+      "start": 228.56,
+      "end": 229.06
+    },
+    {
+      "word": "Đừng",
+      "start": 229.38,
+      "end": 229.58
+    },
+    {
+      "word": "lặng",
+      "start": 229.58,
+      "end": 229.92
+    },
+    {
+      "word": "im",
+      "start": 229.92,
+      "end": 230.06
+    },
+    {
+      "word": "để",
+      "start": 230.06,
+      "end": 230.32
+    },
+    {
+      "word": "lòng",
+      "start": 230.32,
+      "end": 230.58
+    },
+    {
+      "word": "em",
+      "start": 230.58,
+      "end": 231.02
+    },
+    {
+      "word": "vỡ",
+      "start": 231.02,
+      "end": 231.72
+    },
+    {
+      "word": "òa",
+      "start": 231.72,
+      "end": 232.12
+    },
+    {
+      "word": "giữa",
+      "start": 232.12,
+      "end": 232.18
+    },
+    {
+      "word": "đêm",
+      "start": 232.18,
+      "end": 232.66
+    },
+    {
+      "word": "đông.",
+      "start": 232.66,
+      "end": 233.6
+    },
+    {
+      "word": "Em",
+      "start": 233.94,
+      "end": 234.06
+    },
+    {
+      "word": "chẳng",
+      "start": 234.06,
+      "end": 234.32
+    },
+    {
+      "word": "thể",
+      "start": 234.32,
+      "end": 234.56
+    },
+    {
+      "word": "nhìn",
+      "start": 234.56,
+      "end": 234.88
+    },
+    {
+      "word": "thẳng",
+      "start": 234.88,
+      "end": 235.3
+    },
+    {
+      "word": "vào",
+      "start": 235.3,
+      "end": 235.6
+    },
+    {
+      "word": "mắt",
+      "start": 235.6,
+      "end": 235.92
+    },
+    {
+      "word": "anh",
+      "start": 235.92,
+      "end": 236.12
+    },
+    {
+      "word": "lúc",
+      "start": 236.12,
+      "end": 236.66
+    },
+    {
+      "word": "này.",
+      "start": 236.66,
+      "end": 237.36
+    },
+    {
+      "word": "Mà",
+      "start": 237.6,
+      "end": 237.8
+    },
+    {
+      "word": "thốt",
+      "start": 237.8,
+      "end": 238.12
+    },
+    {
+      "word": "lên",
+      "start": 238.12,
+      "end": 238.34
+    },
+    {
+      "word": "câu",
+      "start": 238.34,
+      "end": 238.6
+    },
+    {
+      "word": "tạm",
+      "start": 238.6,
+      "end": 238.94
+    },
+    {
+      "word": "biệt",
+      "start": 238.94,
+      "end": 239.22
+    },
+    {
+      "word": "sao",
+      "start": 239.22,
+      "end": 239.62
+    },
+    {
+      "word": "quá",
+      "start": 239.62,
+      "end": 240.12
+    },
+    {
+      "word": "đắng",
+      "start": 240.12,
+      "end": 240.9
+    },
+    {
+      "word": "cay.",
+      "start": 240.9,
+      "end": 241.38
+    },
+    {
+      "word": "Anh",
+      "start": 241.96,
+      "end": 242.22
+    },
+    {
+      "word": "hiểu",
+      "start": 242.22,
+      "end": 242.58
+    },
+    {
+      "word": "lòng",
+      "start": 242.58,
+      "end": 242.86
+    },
+    {
+      "word": "em,",
+      "start": 242.86,
+      "end": 243.32
+    },
+    {
+      "word": "hiểu",
+      "start": 243.36,
+      "end": 243.62
+    },
+    {
+      "word": "rất",
+      "start": 243.62,
+      "end": 243.96
+    },
+    {
+      "word": "rõ",
+      "start": 243.96,
+      "end": 244.24
+    },
+    {
+      "word": "em",
+      "start": 244.24,
+      "end": 244.88
+    },
+    {
+      "word": "mà.",
+      "start": 244.88,
+      "end": 245.36
+    },
+    {
+      "word": "Chẳng",
+      "start": 245.66,
+      "end": 245.86
+    },
+    {
+      "word": "đủ",
+      "start": 245.86,
+      "end": 246.1
+    },
+    {
+      "word": "can",
+      "start": 246.1,
+      "end": 246.42
+    },
+    {
+      "word": "đảm",
+      "start": 246.42,
+      "end": 246.66
+    },
+    {
+      "word": "nhìn",
+      "start": 246.66,
+      "end": 246.86
+    },
+    {
+      "word": "bóng",
+      "start": 246.86,
+      "end": 247.4
+    },
+    {
+      "word": "anh",
+      "start": 247.4,
+      "end": 247.64
+    },
+    {
+      "word": "bước",
+      "start": 247.64,
+      "end": 248.06
+    },
+    {
+      "word": "thật",
+      "start": 248.06,
+      "end": 248.44
+    },
+    {
+      "word": "xa.",
+      "start": 248.44,
+      "end": 249.4
+    },
+    {
+      "word": "Anh",
+      "start": 249.68,
+      "end": 249.86
+    },
+    {
+      "word": "biết",
+      "start": 249.86,
+      "end": 250.14
+    },
+    {
+      "word": "em",
+      "start": 250.14,
+      "end": 250.44
+    },
+    {
+      "word": "yếu",
+      "start": 250.44,
+      "end": 250.92
+    },
+    {
+      "word": "mềm",
+      "start": 250.92,
+      "end": 251.8
+    },
+    {
+      "word": "chẳng",
+      "start": 251.8,
+      "end": 252.2
+    },
+    {
+      "word": "giấu",
+      "start": 252.2,
+      "end": 252.62
+    },
+    {
+      "word": "được",
+      "start": 252.62,
+      "end": 253.02
+    },
+    {
+      "word": "đâu.",
+      "start": 253.02,
+      "end": 253.84
+    },
+    {
+      "word": "Chỉ",
+      "start": 253.84,
+      "end": 254.82
+    },
+    {
+      "word": "muốn",
+      "start": 254.82,
+      "end": 255.1
+    },
+    {
+      "word": "chạy",
+      "start": 255.1,
+      "end": 255.5
+    },
+    {
+      "word": "về",
+      "start": 255.5,
+      "end": 255.7
+    },
+    {
+      "word": "ôm",
+      "start": 255.7,
+      "end": 256.48
+    },
+    {
+      "word": "chặt",
+      "start": 256.48,
+      "end": 256.76
+    },
+    {
+      "word": "anh",
+      "start": 256.76,
+      "end": 257.82
+    },
+    {
+      "word": "như",
+      "start": 257.82,
+      "end": 258.22
+    },
+    {
+      "word": "bắt",
+      "start": 258.22,
+      "end": 259.12
+    },
+    {
+      "word": "đầu",
+      "start": 259.12,
+      "end": 260.46
+    }
+  ],
+  "outro": [
+    {
+      "word": "Chỉ",
+      "start": 289.58,
+      "end": 290.98
+    },
+    {
+      "word": "muốn",
+      "start": 290.98,
+      "end": 291.4
+    },
+    {
+      "word": "chạy",
+      "start": 291.4,
+      "end": 291.86
+    },
+    {
+      "word": "về",
+      "start": 291.86,
+      "end": 292.16
+    },
+    {
+      "word": "ôm",
+      "start": 292.16,
+      "end": 292.92
+    },
+    {
+      "word": "chặt",
+      "start": 292.92,
+      "end": 293.38
+    },
+    {
+      "word": "anh",
+      "start": 293.38,
+      "end": 295.84
+    },
+    {
+      "word": "như",
+      "start": 295.84,
+      "end": 297.7
+    },
+    {
+      "word": "ban",
+      "start": 297.7,
+      "end": 298.94
+    },
+    {
+      "word": "đầu.",
+      "start": 298.94,
+      "end": 300.16
+    }
+  ]
+}
